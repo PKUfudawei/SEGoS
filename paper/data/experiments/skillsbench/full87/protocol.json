@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "benchmark": "skillsbench",
+  "protocol": "full87",
+  "description": "Full-benchmark evolution and evaluation on 87 tasks.",
+  "path_base": "repository_root",
+  "task_archive": "benchmarks/skillsbench/tasks.tar.gz",
+  "split_file": "benchmarks/skillsbench/splits/train50_eval37.json",
+  "evolution_tasks": {
+    "split_keys": [
+      "train",
+      "eval"
+    ],
+    "count": 87
+  },
+  "evaluation_tasks": {
+    "split_keys": [
+      "train",
+      "eval"
+    ],
+    "count": 87
+  },
+  "split_seed": 2026,
+  "attempts_per_task": 2,
+  "skillset": {
+    "name": "skills_1000",
+    "archive": "skillsets/archives/skills_1000.tar.gz"
+  },
+  "scores": [
+    {
+      "path": "experiments/skillsbench/full87/scores/deepseek-v4-flash-0731_attempt_scores.jsonl",
+      "model": "deepseek-v4-flash-0731",
+      "methods": [
+        "SE-GoS",
+        "SkillDAG"
+      ],
+      "records": 348,
+      "graph_by_method": {
+        "SE-GoS": null,
+        "SkillDAG": null
+      }
+    },
+    {
+      "path": "experiments/skillsbench/full87/scores/gpt-5.2-codex_attempt_scores.jsonl",
+      "model": "gpt-5.2-codex",
+      "methods": [
+        "SE-GoS",
+        "SkillDAG"
+      ],
+      "records": 348,
+      "graph_by_method": {
+        "SE-GoS": null,
+        "SkillDAG": null
+      }
+    },
+    {
+      "path": "experiments/skillsbench/full87/scores/minimax-m2.7_attempt_scores.jsonl",
+      "model": "minimax-m2.7",
+      "methods": [
+        "SE-GoS",
+        "SkillDAG"
+      ],
+      "records": 348,
+      "graph_by_method": {
+        "SE-GoS": null,
+        "SkillDAG": null
+      }
+    }
+  ],
+  "graphs": [
+    "experiments/skillsbench/full87/graphs/segos_coldstart_skills1000.json",
+    "experiments/skillsbench/full87/graphs/segos_evolved_skills1000_round1.json",
+    "experiments/skillsbench/full87/graphs/segos_evolved_skills1000_round2.json",
+    "experiments/skillsbench/full87/graphs/segos_evolved_skills1000_round3.json"
+  ],
+  "evolution_artifacts": [
+    "experiments/skillsbench/full87/evolution/segos_evolution_deltas.tar.gz"
+  ],
+  "controls": [
+    "experiments/skillsbench/full87/controls/evolved_typed_gos",
+    "experiments/skillsbench/full87/controls/random_rewire_seed42"
+  ],
+  "configuration": null,
+  "metadata_notes": [
+    "All artifact paths are relative to the repository root.",
+    "Graph-to-score checkpoint associations and complete run configurations are not recorded in the source score files; null means unknown, not not-applicable.",
+    "Graph snapshots and evidence retain their recorded payloads.",
+    "The all_attempts policy describes the intended/current implementation protocol. Released legacy task-level signals are incomplete evidence for its historical execution; see RELEASE_LIMITATIONS.md."
+  ],
+  "evolution_attempt_policy": "all_attempts",
+  "attempt_merging": false,
+  "evidence_normalization": "Workflow support and reinforcement normalized by valid attempts per training task; dependency, exposure and avoid evidence count distinct tasks.",
+  "reward_protocol": "native",
+  "reward_protocol_source": "Author confirmation on 2026-12-24; original per-attempt verifier reports are not included."
+}

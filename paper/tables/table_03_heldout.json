@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "table_number": 3,
+  "labels": [
+    "tab:heldout",
+    "tab:paired"
+  ],
+  "caption": "Held-out performance and paired comparisons. Metrics and MemRL* follow Table tab:main. Bold/underline mark best/second-best in (a); W/T/L denote task-level wins/ties/losses in (b). Differences are computed by subtracting reward percentages; CIs use the same scale. CIs and p-values are unadjusted for multiple comparisons.",
+  "caption_latex": "\\textbf{Held-out performance and paired comparisons.} Metrics and MemRL$^{*}$ follow Table~\\ref{tab:main}. Bold/underline mark best/second-best in (a); W/T/L denote task-level wins/ties/losses in (b). Differences are computed by subtracting reward percentages; CIs use the same scale. CIs and $p$-values are unadjusted for multiple comparisons.",
+  "source": {
+    "file": "sections/experiment.tex",
+    "line": 77,
+    "table_sha256": "c308360c976b458a690988f07f776bb366fd3270aa406f6f7ed9788944d0097a"
+  },
+  "panels": [
+    {
+      "panel": "a",
+      "columns": [
+        "Method",
+        "R ↑",
+        "T ↓",
+        "S ↓"
+      ],
+      "rows": [
+        {
+          "kind": "header",
+          "cells": [
+            {
+              "latex": "Method",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Method",
+              "value": "Method"
+            },
+            {
+              "latex": "R $\\uparrow$",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "R ↑",
+              "value": "R ↑"
+            },
+            {
+              "latex": "T $\\downarrow$",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "T ↓",
+              "value": "T ↓"
+            },
+            {
+              "latex": "S $\\downarrow$",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "S ↓",
+              "value": "S ↓"
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "cells": [
+            {
+              "latex": "Vanilla",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Vanilla",
+              "value": "Vanilla"
+            },
+            {
+              "latex": "44.8",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "44.8",
+              "value": 44.8
+            },
+            {
+              "latex": "5.23",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "5.23",
+              "value": 5.23
+            },
+            {
+              "latex": "\\underline{608.9}",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "608.9",
+              "value": 608.9,
+              "emphasis": "underline"
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "cells": [
+            {
+              "latex": "Vector",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Vector",
+              "value": "Vector"
+            },
+            {
+              "latex": "38.1",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "38.1",
+              "value": 38.1
+            },
+            {
+              "latex": "\\textbf{3.01}",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "3.01",
+              "value": 3.01,
+              "emphasis": "bold"
+            },
+            {
+              "latex": "\\textbf{573.4}",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "573.4",
+              "value": 573.4,
+              "emphasis": "bold"
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "cells": [
+            {
+              "latex": "MemRL$^{*}$",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "MemRL*",
+              "value": "MemRL*"
+            },
+            {
+              "latex": "49.0",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "49.0",
+              "value": 49.0
+            },
+            {
+              "latex": "\\underline{3.12}",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "3.12",
+              "value": 3.12,
+              "emphasis": "underline"
+            },
+            {
+              "latex": "613.2",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "613.2",
+              "value": 613.2
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "cells": [
+            {
+              "latex": "GoS",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "GoS",
+              "value": "GoS"
+            },
+            {
+              "latex": "52.9",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "52.9",
+              "value": 52.9
+            },
+            {
+              "latex": "3.30",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "3.30",
+              "value": 3.3
+            },
+            {
+              "latex": "631.4",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "631.4",
+              "value": 631.4
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "cells": [
+            {
+              "latex": "SkillDAG",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "SkillDAG",
+              "value": "SkillDAG"
+            },
+            {
+              "latex": "\\underline{54.2}",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "54.2",
+              "value": 54.2,
+              "emphasis": "underline"
+            },
+            {
+              "latex": "3.65",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "3.65",
+              "value": 3.65
+            },
+            {
+              "latex": "721.7",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "721.7",
+              "value": 721.7
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "cells": [
+            {
+              "latex": "SE-GoS",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "SE-GoS",
+              "value": "SE-GoS"
+            },
+            {
+              "latex": "\\textbf{58.3}",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "58.3",
+              "value": 58.3,
+              "emphasis": "bold"
+            },
+            {
+              "latex": "3.19",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "3.19",
+              "value": 3.19
+            },
+            {
+              "latex": "650.8",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "650.8",
+              "value": 650.8
+            }
+          ]
+        }
+      ],
+      "data": [
+        [
+          "Vanilla",
+          44.8,
+          5.23,
+          608.9
+        ],
+        [
+          "Vector",
+          38.1,
+          3.01,
+          573.4
+        ],
+        [
+          "MemRL*",
+          49.0,
+          3.12,
+          613.2
+        ],
+        [
+          "GoS",
+          52.9,
+          3.3,
+          631.4
+        ],
+        [
+          "SkillDAG",
+          54.2,
+          3.65,
+          721.7
+        ],
+        [
+          "SE-GoS",
+          58.3,
+          3.19,
+          650.8
+        ]
+      ]
+    },
+    {
+      "panel": "b",
+      "columns": [
+        "Backbone",
+        "Protocol",
+        "Tasks",
+        "W/T/L",
+        "Difference (%)",
+        "95% paired CI (%)",
+        "Wilcoxon p"
+      ],
+      "rows": [
+        {
+          "kind": "header",
+          "cells": [
+            {
+              "latex": "Backbone",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Backbone",
+              "value": "Backbone"
+            },
+            {
+              "latex": "Protocol",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Protocol",
+              "value": "Protocol"
+            },
+            {
+              "latex": "Tasks",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Tasks",
+              "value": "Tasks"
+            },
+            {
+              "latex": "W/T/L",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "W/T/L",
+              "value": "W/T/L"
+            },
+            {
+              "latex": "Difference (\\%)",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Difference (%)",
+              "value": "Difference (%)"
+            },
+            {
+              "latex": "95\\% paired CI (\\%)",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "95% paired CI (%)",
+              "value": "95% paired CI (%)"
+            },
+            {
+              "latex": "Wilcoxon $p$",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Wilcoxon p",
+              "value": "Wilcoxon p"
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "cells": [
+            {
+              "latex": "deepseek-v4-flash-0731",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "deepseek-v4-flash-0731",
+              "value": "deepseek-v4-flash-0731"
+            },
+            {
+              "latex": "Full87",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Full87",
+              "value": "Full87"
+            },
+            {
+              "latex": "87",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "87",
+              "value": 87
+            },
+            {
+              "latex": "13/69/5",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "13/69/5",
+              "value": "13/69/5"
+            },
+            {
+              "latex": "+4.09",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "+4.09",
+              "value": 4.09
+            },
+            {
+              "latex": "[+0.24, +8.05]",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "[+0.24, +8.05]",
+              "value": "[+0.24, +8.05]"
+            },
+            {
+              "latex": "0.0419",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "0.0419",
+              "value": 0.0419
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "cells": [
+            {
+              "latex": "minimax-m2.7",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "minimax-m2.7",
+              "value": "minimax-m2.7"
+            },
+            {
+              "latex": "Full87",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Full87",
+              "value": "Full87"
+            },
+            {
+              "latex": "87",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "87",
+              "value": 87
+            },
+            {
+              "latex": "7/78/2",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "7/78/2",
+              "value": "7/78/2"
+            },
+            {
+              "latex": "+1.20",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "+1.20",
+              "value": 1.2
+            },
+            {
+              "latex": "[+0.15, +2.69]",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "[+0.15, +2.69]",
+              "value": "[+0.15, +2.69]"
+            },
+            {
+              "latex": "0.0391",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "0.0391",
+              "value": 0.0391
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "cells": [
+            {
+              "latex": "gpt-5.2-codex",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "gpt-5.2-codex",
+              "value": "gpt-5.2-codex"
+            },
+            {
+              "latex": "Full87",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Full87",
+              "value": "Full87"
+            },
+            {
+              "latex": "87",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "87",
+              "value": 87
+            },
+            {
+              "latex": "8/77/2",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "8/77/2",
+              "value": "8/77/2"
+            },
+            {
+              "latex": "+1.33",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "+1.33",
+              "value": 1.33
+            },
+            {
+              "latex": "[+0.06, +3.12]",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "[+0.06, +3.12]",
+              "value": "[+0.06, +3.12]"
+            },
+            {
+              "latex": "0.0352",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "0.0352",
+              "value": 0.0352
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "cells": [
+            {
+              "latex": "deepseek-v4-flash-0731",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "deepseek-v4-flash-0731",
+              "value": "deepseek-v4-flash-0731"
+            },
+            {
+              "latex": "Heldout37",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "Heldout37",
+              "value": "Heldout37"
+            },
+            {
+              "latex": "37",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "37",
+              "value": 37
+            },
+            {
+              "latex": "6/30/1",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "6/30/1",
+              "value": "6/30/1"
+            },
+            {
+              "latex": "+4.16",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "+4.16",
+              "value": 4.16
+            },
+            {
+              "latex": "[+0.66, +8.61]",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "[+0.66, +8.61]",
+              "value": "[+0.66, +8.61]"
+            },
+            {
+              "latex": "0.0469",
+              "row_span": 1,
+              "column_span": 1,
+              "text": "0.0469",
+              "value": 0.0469
+            }
+          ]
+        }
+      ],
+      "data": [
+        [
+          "deepseek-v4-flash-0731",
+          "Full87",
+          87,
+          "13/69/5",
+          4.09,
+          "[+0.24, +8.05]",
+          0.0419
+        ],
+        [
+          "minimax-m2.7",
+          "Full87",
+          87,
+          "7/78/2",
+          1.2,
+          "[+0.15, +2.69]",
+          0.0391
+        ],
+        [
+          "gpt-5.2-codex",
+          "Full87",
+          87,
+          "8/77/2",
+          1.33,
+          "[+0.06, +3.12]",
+          0.0352
+        ],
+        [
+          "deepseek-v4-flash-0731",
+          "Heldout37",
+          37,
+          "6/30/1",
+          4.16,
+          "[+0.66, +8.61]",
+          0.0469
+        ]
+      ]
+    }
+  ]
+}

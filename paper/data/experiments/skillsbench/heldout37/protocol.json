@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "benchmark": "skillsbench",
+  "protocol": "heldout37",
+  "description": "Evolve on train50 and evaluate on disjoint heldout37.",
+  "path_base": "repository_root",
+  "task_archive": "benchmarks/skillsbench/tasks.tar.gz",
+  "split_file": "benchmarks/skillsbench/splits/train50_eval37.json",
+  "evolution_tasks": {
+    "split_keys": [
+      "train"
+    ],
+    "count": 50
+  },
+  "evaluation_tasks": {
+    "split_keys": [
+      "eval"
+    ],
+    "count": 37
+  },
+  "split_seed": 2026,
+  "attempts_per_task": 2,
+  "skillset": {
+    "name": "skills_1000",
+    "archive": "skillsets/archives/skills_1000.tar.gz"
+  },
+  "scores": [
+    {
+      "path": "experiments/skillsbench/heldout37/scores/deepseek-v4-flash-0731_attempt_scores.jsonl",
+      "model": "deepseek-v4-flash-0731",
+      "methods": [
+        "SE-GoS",
+        "SkillDAG"
+      ],
+      "records": 148,
+      "graph_by_method": {
+        "SE-GoS": null,
+        "SkillDAG": null
+      }
+    }
+  ],
+  "graphs": [
+    "experiments/skillsbench/heldout37/graphs/segos_evolved_skills1000_heldout_train50.json"
+  ],
+  "evolution_artifacts": [
+    "experiments/skillsbench/heldout37/evolution/segos_evolution_deltas.tar.gz"
+  ],
+  "controls": [],
+  "configuration": null,
+  "metadata_notes": [
+    "All artifact paths are relative to the repository root.",
+    "Graph-to-score checkpoint associations and complete run configurations are not recorded in the source score files; null means unknown, not not-applicable.",
+    "Graph snapshots and evidence retain their recorded payloads.",
+    "The all_attempts policy describes the intended/current implementation protocol. Released legacy task-level signals are incomplete evidence for its historical execution; see RELEASE_LIMITATIONS.md."
+  ],
+  "evolution_attempt_policy": "all_attempts",
+  "attempt_merging": false,
+  "evidence_normalization": "Workflow support and reinforcement normalized by valid attempts per training task; dependency, exposure and avoid evidence count distinct tasks.",
+  "reward_protocol": "native",
+  "reward_protocol_source": "Author confirmation on 2026-12-24; original per-attempt verifier reports are not included."
+}
